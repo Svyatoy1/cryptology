@@ -1,0 +1,8 @@
+.lab1
+.lab2
+*.exe
+*.out
+*.o
+*.obj
+*.bin
+.vscode/
