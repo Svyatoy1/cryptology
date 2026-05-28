@@ -2,7 +2,7 @@
 
 This lab contains a C++ implementation of the SHA-1 cryptographic hash function.
 
-SHA-1 is not an encryption algorithm. It is a hash function.  
+SHA-1 is a hash function.  
 It transforms an input message of any length into a fixed-size 160-bit hash value.
 
 The result is usually written as 40 hexadecimal characters.
